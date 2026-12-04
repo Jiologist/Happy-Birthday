@@ -76,8 +76,9 @@ muteBtn.addEventListener('click', () => {
 document.getElementById('intro').addEventListener('click', () => { phone.classList.add('open'); burst(); sfx('open'); playTune(1.1); });
 function blow(){
   cake.classList.toggle('out');
-  if (cake.classList.contains('out')) { burst(); sfx('out'); } else sfx('relight');? "Hope it comes true para di kana 4'11"
-    ? "Hope it comes true para di kana 4'11'"
+  if (cake.classList.contains('out')) { burst(); sfx('out'); } else sfx('relight');
+  hint.textContent = cake.classList.contains('out')
+    ? "Hope it comes true para di kana 4'11"
     : 'Tap mo yung cake okay 🎂';
 }
 cake.addEventListener('click', blow);
