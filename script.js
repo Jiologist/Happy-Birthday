@@ -78,7 +78,7 @@ function blow(){
   cake.classList.toggle('out');
   if (cake.classList.contains('out')) { burst(); sfx('out'); } else sfx('relight');? "Hope it comes true para di kana 4'11"
     ? "Hope it comes true para di kana 4'11'"
-    : 'Tap the cake to blow out the candles';
+    : 'Tap mo yung cake okay 🎂';
 }
 cake.addEventListener('click', blow);
 cake.addEventListener('keydown', e => { if(e.key==='Enter'||e.key===' '){ e.preventDefault(); blow(); } });
