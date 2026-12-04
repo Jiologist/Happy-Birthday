@@ -78,7 +78,7 @@ function blow(){
   cake.classList.toggle('out');
   if (cake.classList.contains('out')) { burst(); sfx('out'); } else sfx('relight');
   hint.textContent = cake.classList.contains('out')
-    ? "Hope it comes true para di kana 4'11"
+    ? "Hope it comes true😼"
     : 'Tap mo yung cake okay 🎂';
 }
 cake.addEventListener('click', blow);
