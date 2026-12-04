@@ -78,7 +78,7 @@ function blow(){
   cake.classList.toggle('out');
   if (cake.classList.contains('out')) { burst(); sfx('out'); } else sfx('relight');
   hint.textContent = cake.classList.contains('out')
-    ? 'Hope it comes true. Tap again to relight.'
+    ? 'Hope it comes true para di kana 4'11'
     : 'Tap the cake to blow out the candles';
 }
 cake.addEventListener('click', blow);
